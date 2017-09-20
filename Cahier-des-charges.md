@@ -17,3 +17,5 @@
 > Collection des textes (documents UIMA), avec leurs annotations respectives, comprises dans un projet.
 + Texte de corpus
 > Le fichier texte ou le fichier de format UIMA.
+
+# Évolution de l'application
