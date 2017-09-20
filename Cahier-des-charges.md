@@ -1,9 +1,8 @@
 # Introduction
-L'application UQO-annotator permettra de modifier les annotations produites par l'outil cTakes [].
+L'application UQO-annotator permettra de modifier des fichiers avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes). Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html).
 
 [comment]: #
- <!-- annoter un fichier texte en se servant de catégories pour une meilleure structure des notes. Ce projet se base sur l’application Brat, qui est un programme d’annotation déjà existant.
-
+ <!-- 
 Brat est un outil basé sur le net qui permet l’annotation d’un texte. Il est conçu spécialement pour une annotation structurée, ou les notes ne sont pas du texte en format libre, mais plutôt en format fixe qui est automatiquement traité et interprété par un ordinateur. Brat prend en format d'entrée un fichier texte et comme format de sortie un UIMA. Il peut aussi prendre un fichier UIMA en entrée pour faire une modification si besoin. Par contre, il ne prend en compte que des fichiers de sa base de données et donc pas de fichiers internes utilisés par d’autres outils, d'où l’objectif de notre projet afin de pouvoir utiliser des fichiers internes. -->
 
 # Glossaire
