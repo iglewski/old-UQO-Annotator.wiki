@@ -7,6 +7,8 @@ Une utilisation future de l’application pourrait exploiter les bénéfices de 
 
 On suppose qu’un utilisateur type n’a pas nécessairement d’expertise particulière en informatique et le logiciel doit donc être assez intuitif.
 
+# Spécification des exigences
+
 # Glossaire
 + Administrateur de projet
 > Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet, et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
