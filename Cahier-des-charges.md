@@ -1,9 +1,9 @@
 # Introduction
-L'application UQO-annotator permettra de modifier des fichiers avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes). Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html).
+L'application UQO-annotator permettra de modifier des fichiers avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes). Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent création/suppression de catégories, création/suppression d'annotations, gestion d'annotateurs par projet.
 
-[comment]: #
- <!-- 
-Brat est un outil basé sur le net qui permet l’annotation d’un texte. Il est conçu spécialement pour une annotation structurée, ou les notes ne sont pas du texte en format libre, mais plutôt en format fixe qui est automatiquement traité et interprété par un ordinateur. Brat prend en format d'entrée un fichier texte et comme format de sortie un UIMA. Il peut aussi prendre un fichier UIMA en entrée pour faire une modification si besoin. Par contre, il ne prend en compte que des fichiers de sa base de données et donc pas de fichiers internes utilisés par d’autres outils, d'où l’objectif de notre projet afin de pouvoir utiliser des fichiers internes. -->
+L’application n’est pas réservée à un seul domaine d’application - elle sera utile dans multiples contextes où l’utilisation des annotations est nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir de textes écrits.
+Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon les catégories “symptôme” et diverses maladies. Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés au patients où l’annotation “diabète” apparaît dans son dossier.
+Une utilisation future de l’application pourrait exploiter les bénéfices de l’apprentissage automatique afin de trouver des liens auparavant inconnus entre certains symptômes et maladies.
 
 # Glossaire
 + Administrateur de projet
