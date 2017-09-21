@@ -21,9 +21,13 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 3. Gestion des projets
 
-    3.1. L'utilisateur doit pouvoir sélectionner un fichier à annoter si ce fichier fait parti de son projet.
+    1. L’application doit permettre de télécharger et téléverser un document;
 
-    3.2. Le logiciel doit permettre à un utilisateur autorisé de modifier l’annotation.
+4. Annotation des documents
+
+    4.1. L'utilisateur doit pouvoir sélectionner un fichier à annoter si ce fichier fait parti de son projet.
+
+    4.2. Le logiciel doit permettre à un utilisateur autorisé de modifier l’annotation.
 
 4. Sécurité
 
@@ -35,7 +39,6 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
         4.2.1. L’application doit permettre de gérer les accès et les restrictions aux projets et documents.
 
-1. L’application doit permettre de télécharger et téléverser un document;
 
 1. Un même mot peut être annoté deux fois;
 
