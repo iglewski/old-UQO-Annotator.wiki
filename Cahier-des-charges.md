@@ -1,6 +1,8 @@
 # Introduction
 L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou annoter des fichiers texte. Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent création/suppression de catégories, création/suppression d'annotations, gestion d'annotateurs par projet.
 
+Dans l’application, un projet n’est autre qu’un corpus de fichiers texte. Chaque projet possède ses propres catégories d’annotations. Une annotation peut être définie dans une ou plusieurs catégories.
+
 L’application n’est pas réservée à un seul domaine d’application - elle sera utile dans multiples contextes où l’utilisation des annotations est nécessaire. En particulier, elle s’intègre bien dans un contexte de recherche et d’apprentissage à partir de textes écrits.
 Par exemple, le département de pédiatrie d’un hôpital universitaire pourrait créer un corpus comportant les notes médicales de ses patients, puis les annoter selon les catégories “symptôme” et diverses maladies. Il serait ensuite possible, par exemple, pour un étudiant en pédiatrie de retrouver tous les symptômes associés au patients où l’annotation “diabète” apparaît dans son dossier.
 Une utilisation future de l’application pourrait exploiter les bénéfices de l’apprentissage automatique afin de trouver des liens auparavant inconnus entre certains symptômes et maladies.
@@ -13,6 +15,10 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
     1.1 L’application doit être disponible sur le web.
 
+    1.2 L’application doit prendre en compte les différents problèmes d’accès concurrent.
+
+    1.3 L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
+
 2. Gestion des utilisateurs
 
     2.1. Le système doit permettre à un utilisateur de créer un compte utilisateur avec des privilèges selon les rôles.
@@ -21,7 +27,11 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 3. Gestion des projets
 
-    1. L’application doit permettre de télécharger et téléverser un document;
+    3.1. L'administrateur de projet doit pouvoir définir le corpus à annoter (téléverser ses documents).
+
+    3.2  Les fichiers ajoutés au projet sont soit des fichiers texte .txt soit des fichiers xml .xmi produits par l'outil cTakes.
+
+    3.3. L'administrateur de projet doit pouvoir définir les catégories du projet.
 
 4. Annotation des documents
 
@@ -29,18 +39,18 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
     4.2. Le logiciel doit permettre à un utilisateur autorisé de modifier l’annotation.
 
-4. Sécurité
+5. Consultation des documents annotés
 
-    4.1. Connexion
+6. Sécurité
 
-        4.1.1. L’application doit permettre de restaurer le mot de passe en cas de perte.
+    6.1. Connexion
 
-    4.2. L'accès au documents
+        6.1.1. L’application doit permettre de restaurer le mot de passe en cas de perte.
 
-        4.2.1. L’application doit permettre de gérer les accès et les restrictions aux projets et documents.
+    6.2. L'accès au documents
 
+        6.2.1. L’application doit permettre de gérer les accès et les restrictions aux projets et documents.
 
-1. Un même mot peut être annoté deux fois;
 
 
 # Glossaire
