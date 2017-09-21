@@ -8,24 +8,37 @@ Une utilisation future de l’application pourrait exploiter les bénéfices de 
 On suppose qu’un utilisateur type n’a pas nécessairement d’expertise particulière en informatique et le logiciel doit donc être assez intuitif.
 
 # Spécification des exigences
+1 Fonctionnement général
+  
+1.1 L’application doit être disponible sur le web;
 
-1. Gestion des utilisateurs
+2. Gestion des utilisateurs
 
-1.1. Le système doit permettre à un utilisateur de créer un compte utilisateur avec des privilèges selon les rôles;
+2.1. Le système doit permettre à un utilisateur de créer un compte utilisateur avec des privilèges selon les rôles;
 
-1.2. L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe;
+2.2. L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe;
 
-2. Gestion des projets
+3. Gestion des projets
 
-[comment] (
-1. Le logiciel doit pouvoir prendre en entrée un fichier texte et permettre à un utilisateur autorisé de l’annoter;
+3.1. L'utilisateur doit pouvoir sélectionner un fichier à annoter si ce fichier fait parti de son projet.
 
-1. Le logiciel doit prendre en entrée un fichier annoté et permettre à un utilisateur autorisé de modifier l’annotation;
-1. L’application doit être disponible sur le web;
+3.2. Le logiciel doit permettre à un utilisateur autorisé de modifier l’annotation.
+
+4. Sécurité
+
+4.1. Connexion
+
+4.1.1. L’application doit permettre de restaurer le mot de passe en cas de perte.
+
+4.2. L'accès au documents
+
+4.2.1. L’application doit permettre de gérer les accès et les restrictions aux projets et documents.
+
+
 1. L’application doit permettre de télécharger et téléverser un document;
-1. L’application doit permettre de gérer les accès et les restrictions aux projets et documents.
+
 1. Un même mot peut être annoté deux fois;
-1. L’application doit permettre de restaurer le mot de passe en cas de perte.)
+
 
 # Glossaire
 + Administrateur de projet
