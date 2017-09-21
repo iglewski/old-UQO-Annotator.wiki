@@ -10,26 +10,30 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 # Spécification des exigences
 
 1. Fonctionnement général
-  1.1 L’application doit être disponible sur le web;
+
+    1.1 L’application doit être disponible sur le web.
 
 2. Gestion des utilisateurs
-  2.1. Le système doit permettre à un utilisateur de créer un compte utilisateur avec des privilèges selon les rôles;
 
-  2.2. L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe;
+    2.1. Le système doit permettre à un utilisateur de créer un compte utilisateur avec des privilèges selon les rôles.
+
+    2.2. L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe.
 
 3. Gestion des projets
-  3.1. L'utilisateur doit pouvoir sélectionner un fichier à annoter si ce fichier fait parti de son projet.
 
-  3.2. Le logiciel doit permettre à un utilisateur autorisé de modifier l’annotation.
+    3.1. L'utilisateur doit pouvoir sélectionner un fichier à annoter si ce fichier fait parti de son projet.
+
+    3.2. Le logiciel doit permettre à un utilisateur autorisé de modifier l’annotation.
 
 4. Sécurité
-  4.1. Connexion
 
-    4.1.1. L’application doit permettre de restaurer le mot de passe en cas de perte.
+    4.1. Connexion
 
-  4.2. L'accès au documents
+        4.1.1. L’application doit permettre de restaurer le mot de passe en cas de perte.
 
-    4.2.1. L’application doit permettre de gérer les accès et les restrictions aux projets et documents.
+    4.2. L'accès au documents
+
+        4.2.1. L’application doit permettre de gérer les accès et les restrictions aux projets et documents.
 
 1. L’application doit permettre de télécharger et téléverser un document;
 
