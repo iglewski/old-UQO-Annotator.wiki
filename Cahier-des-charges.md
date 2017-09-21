@@ -37,11 +37,13 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
     4.1. L'utilisateur doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet.
 
-    4.2. Le logiciel doit permettre à un utilisateur autorisé de modifier l’annotation.
+    4.2. Le logiciel doit permettre à un utilisateur autorisé de supprimer une annotation existante ou ajouter une nouvelle annotation.
 
 5. Consultation des documents annotés
 
-    5.1 Un lecteur doit pouvoir voir les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+    5.1 Un lecteur doit pouvoir visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+
+    5.2 Il a aussi la possibilité de télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
 6. Sécurité
 
