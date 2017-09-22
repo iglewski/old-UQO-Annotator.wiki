@@ -99,4 +99,13 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 + Texte de corpus
 > Le fichier texte ou le fichier de format UIMA.
 
+# Contraintes d’ordre général
+- Tout le cheminement (cahier de charges, plan de tests, code, ...) doit être partagé sur GitHub.
+
+- L'application doit fonctionner au moins sur les navigateurs Chrome et Firefox.
+
+- L'application serait développée en utilisant soit la plateforme de développement Firebase, soit Docker sur un VPS Linux, soit ... .
+
 # Évolution de l'application
+
+- Traitement des situations où deux annotateurs ne sont pas en accord (e.g. niveau de certitude).
