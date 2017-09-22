@@ -17,39 +17,61 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
     1.2 L’application doit prendre en compte les différents problèmes d’accès concurrent.
 
-    1.3 L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
+    1.3 On distingue quatre types d’utilisateurs pour cette application.
 
-2. Gestion des utilisateurs
+| Utilisateurs  | Fonctions |
+| ------------- | ------------- |
+| Administrateur du système  | Il doit pouvoir gérer les administrateurs de projet  |
+| Administrateur du projet  | Il doit pouvoir créer un projet, gérer les annotateurs du projet, gérer les catégories d’annotation, gérer les documents du projet  |
+| Annotateur  | Il doit pouvoir consulter et annoter un document |
+| Lecteur  | Il doit pouvoir consulter les documents annotés |
+<p align="center">Table: Rôles des utilisateurs</p>
 
-    2.1. Le système doit permettre à un utilisateur de créer un compte utilisateur avec des privilèges selon les rôles.
 
-    2.2. L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe.
+    1.4 L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
 
-3. Gestion des projets
+2. Administrateur du système
 
-    3.1. L'administrateur de projet doit pouvoir définir le corpus à annoter (téléverser ses documents).
+    2.1. Il doit pouvoir créer un compte d'administrateur de projet pour chaque projet.
+
+    2.2. Il a aussi tous les droits d'administrateur de projet.
+
+3. Administrateur de projet
+
+    3.1. Il doit pouvoir définir le corpus à annoter (téléverser ses documents).
 
     3.2  Les fichiers ajoutés au projet sont soit des fichiers texte .txt soit des fichiers xml .xmi produits par l'outil cTakes.
 
     3.3. L'administrateur de projet doit pouvoir définir les catégories du projet.
 
-4. Annotation des documents
+    3.4. Il doit pouvoir ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
-    4.1. L'utilisateur doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet.
+    3.5. Il a aussi tous les droits d'annotateur.
 
-    4.2. Le logiciel doit permettre à un utilisateur autorisé de supprimer une annotation existante ou ajouter une nouvelle annotation.
+4. Annotateur
 
-5. Consultation des documents annotés
+    4.1. Il doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet.
 
-    5.1 Un lecteur doit pouvoir visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+    4.2. Il doit pouvoir visualiser les annotations existantes d'une catégorie donnée et les textes correspondants. 
 
-    5.2 Il a aussi la possibilité de télécharger un fichier ou un corpus entier avec ses différentes annotations.
+    4.3. Il doit pouvoir supprimer une annotation existante.
+
+    4.4. Il doit pouvoir ajouter une nouvelle annotation à partir d'un texte sélectionné.
+
+
+5. Lecteur
+
+    5.1 Il doit pouvoir visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+
+    5.2 Il a la possibilité de télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
 6. Sécurité
 
     6.1. Connexion
 
-        6.1.1. L’application doit permettre de restaurer le mot de passe en cas de perte.
+        6.1.1. L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe.
+
+        6.1.2. L’application doit permettre de restaurer le mot de passe en cas de perte.
 
     6.2. L'accès au documents
 
