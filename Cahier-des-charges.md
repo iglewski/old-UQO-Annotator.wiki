@@ -104,7 +104,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
 - L'application doit fonctionner au moins sur les navigateurs Chrome et Firefox.
 
-- L'application serait développée en utilisant soit la plateforme de développement Firebase, soit Docker sur un VPS Linux, soit ... .
+- L'application sera développée en utilisant soit la plateforme de développement Firebase, soit Docker sur un VPS Linux, soit ... .
 
 # Évolution de l'application
 
