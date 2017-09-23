@@ -18,6 +18,8 @@
 
     ``6.2.`` [L'accès au documents](#acces)
 
+    ``7.`` [Interfaces externes](#interfaces)
+
 3. [Glossaire](#glossaire)
 
 4. [Contraintes d’ordre général](#contraintes)
@@ -113,6 +115,37 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
     6.2. L'accès au documents
 
         6.2.1. L’application doit permettre de gérer les accès et les restrictions aux projets et documents.
+
+<a name="interfaces"></a>
+7. Interfaces externes
+
+    7.1. Interface d’authentification des utilisateurs
+
+    Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question.
+    Source de données : Les données en relations avec les utilisateurs sont récupérées directement de la base de données en place.
+    Relation avec les autres interfaces : Cette interface définit les droits que l’utilisateur a lorsque sa session est commencée.
+
+    7.2. Interface de sélection du répertoire
+
+    Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte.
+    Source et destination de données : Les données sont récupérées et importées directement de la base de données en place.
+    Relation avec les autres interfaces : Cette interface définit ce qui sera ouvert dans l’interface de manipulation des données.
+
+    7.3. Interface d’administrateur de projet
+
+    Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.
+    Source et destination de données : Toutes données modifiées ou ajoutées (permissions et utilisateurs) proviennent de la base de données en place.
+    Relation avec les autres interfaces : Cette interface en affecte plusieurs dont l’interface de manipulation des données.
+
+    7.4. Interface de manipulation des données
+
+    Cette interface permet de visualiser le fichier xml et de lui appliquer des annotations.
+    Destination de données : Toutes données modifiées prennent effet directement dans la base de données en place.
+    Relation avec les autres interfaces : Cette interface est dépendante de l’interface de création de catégories.
+
+    7.5. Interface de création de catégories
+
+    7.6. Interface de l’administrateur système
 
 <a name="glossaire"></a>
 # Glossaire
