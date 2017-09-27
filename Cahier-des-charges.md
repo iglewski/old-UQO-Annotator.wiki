@@ -59,7 +59,7 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 <p align="center">Table: Rôles des utilisateurs</p>
 
 
-    1.4 L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
+1.4 L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
 
 <a name="admin"></a>
 2. Administrateur du système
