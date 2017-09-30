@@ -73,9 +73,13 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 
     3.1. Il doit pouvoir définir le corpus à annoter (téléverser ses documents).
 
-    3.2  Les fichiers ajoutés au projet sont soit des fichiers texte .txt soit des fichiers xml .xmi produits par l'outil cTakes.
+    3.1.1. Un corpus contient les fichiers suivants:
+           - un ou plusieurs fichiers qui définissent les catégories d'annotation ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
+           - les fichiers texte .txt à annoter
+           - les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi)
+             qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
 
-    3.3. Il doit pouvoir définir les catégories du projet.
+    3.3. Il doit pouvoir modifier les catégories du projet.
 
     3.4. Il doit pouvoir ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
