@@ -79,11 +79,11 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
            - les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi)
              qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
 
-    3.3. Il doit pouvoir modifier les catégories du projet.
+    3.2. Il doit pouvoir modifier les catégories du projet.
 
-    3.4. Il doit pouvoir ajouter de nouveaux utilisateurs (annotateurs) de projet.
+    3.3. Il doit pouvoir ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
-    3.5. Il a aussi tous les droits d'annotateur.
+    3.4. Il a aussi tous les droits d'annotateur.
 
 <a name="annotateur"></a>
 4. Annotateur
