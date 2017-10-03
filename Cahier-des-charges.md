@@ -1,5 +1,5 @@
 # Historique des modifications
-|Date|Version|Description|Auteur|
+|Date|Version|Description|Auteurs|
 |-------|-------|-------|-------|
 2017-09-19|1.0|Création du document|Groupes 1, 2, 3|
 
