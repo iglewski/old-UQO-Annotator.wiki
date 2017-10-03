@@ -1,3 +1,8 @@
+# Historique des modifications
+|Date|Version|Description|Auteur|
+|-------|-------|-------|-------|
+2017-09-19|1.0|Création du document|Groupes 1, 2, 3|
+
 # Table des matières
 1. [Introduction](#introduction)
 2. [Spécification des exigences](#exigences)
