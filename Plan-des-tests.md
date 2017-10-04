@@ -1,4 +1,69 @@
-# A. Tests unitaires
+# I. Tests unitaires
+
+## 1. Fonctionnement général
+
+<table>
+<tr>
+<td>Objectif:</td>
+<td>L’application doit prendre en compte les différents problèmes d’accès concurrent.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>1.2</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>Connexion établie seulement si les données valides.</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td>Ne pas utiliser de vrais utilisateurs.</td>
+</tr>
+</table>
+
+6.2.a Scénario de test
+
+<table>
+<tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> Non</td>
+<td>L’utilisateur 1 se connecte à l’application</td>
+<td>Identifiant et mot de passe valides.</td>
+<td></td>
+</tr>
+<tr>
+<td> 2 </td>
+<td> Oui </td>
+<td>L’utilisateur 2 se connecte également à l’application</td>
+<td> Identifiant et mot de passe valides.</td>
+<td></td>
+</tr>
+<tr>
+<td> 3 </td>
+<td> Non</td>
+<td>L’utilisateur 1 sélectionne un projet</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td> 4 </td>
+<td> Non</td>
+<td>À compléter</td>
+<td></td>
+<td></td>
+</tr>
+</table> 
 
 ## 6. Sécurité
 
