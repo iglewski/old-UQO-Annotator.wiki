@@ -1,0 +1,484 @@
+# 1. Tests unitaires
+
+1.1 Connexion et authentification
+
+1.1.1 Connexion au serveur
+
+<table>
+<tr>
+<td>Objectif:</td>
+<td>L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>Connexion établie seulement si les données valides.</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td>Ne pas utiliser de vrais utilisateurs.</td>
+</tr>
+</table>
+
+1.1.1.a Scénario de test
+
+<table>
+<tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> Oui </td>
+<td>Initier la connexion au serveur</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td> 2 </td>
+<td> Oui </td>
+<td> Authentifier l'utilisateur</td>
+<td> Identifiant et mot de passe valide.</td>
+<td>Confirmation que l'utilisateur est connecté.</td>
+</tr>
+<tr>
+<td> 3 </td>
+<td> Oui </td>
+<td> Fermer la session </td>
+<td></td>
+<td>Confirmation que l'utilisateur est disconnecté.</td>
+</tr>
+</table> 
+
+<!--
+
+| | |
+|-----------|------------|
+|Objectif   |L’application doit être disponible sur le Web  |
+|Référence au cahier des charges  |[SP[1.1]](https://github.com/iglewski/UQO-Annotator/wiki/Cahier-des-charges#1-fonctionnement-g%C3%A9n%C3%A9ral)  |
+|Technique  |On utilise la commande Linux curl  |
+|Critère de succès  |Si la commande curl retourne le code HTML de l’application  |
+|Considérations particulières  |La machine d’où est effectué le test doit avoir accès à internet  |
+|Nom  |Damien Montmoulinex  |
+| | |
+| | |
+|Objectif|L’application doit prendre en compte les différents problèmes d’accès concurrents|
+|Référence au cahier des charges|SP[1.2]|
+|Technique|Deux utilisateurs se connectent et annotent simultanément le même texte, on vérifie que les deux utilisateurs travaillent sans problème.|
+|Critère de succès|Deux utilisateurs peuvent utiliser simultanément l’application|
+|Considérations particulières|1-Les utilisateurs doivent avoir accès au projet et au document à annoter 2-Les utilisateurs se connectent via le web à partir de deux périphériques différents|
+|Nom|Annick Bouyom|
+| | |
+| | |
+|Objectif|L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.|
+|Référence au cahier des charges|SP[1.3]|
+|Technique|Suivre les étapes du scénario|
+|Critère de succès|Affichage des statistiques|
+|Considérations particulières|L’utilisateur doit avoir accès à un projet ainsi qu'à un document dans le projet|
+|Nom|Annick Bouyom|
+| | |
+| | |
+|Objectif|Le système doit permettre à un utilisateur de créer un compte utilisateur avec des privilèges selon les rôles.|
+|Référence au cahier des charges|SP[2.1]|
+|Technique|Cliquer sur le bouton d’inscription.|
+|Obtenir les privilèges d’utilisations.|
+|Critère de succès|1-L’utilisateur est inscrit; 2-L’utilisateur a le rôle de lecteur lors de l’inscription; 3-Le gestionnaire du projet peut lui donner les privilèges selon les rôles.|
+|Considérations particulières|1- Un utilisateur a été enregistré. 2-L’utilisateur a un nouveau rôle.|
+|Nom|Josaphat Mayuba|
+| | |
+| | |
+|Objectif|L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe.|
+|Référence au cahier des charges|SP[2.2]|
+|Technique|Se connecter|
+|Critère de succès|L’utilisateur s’est bien connecté et a droit à ses privilèges.|
+|Considérations particulières|1- L’utilisateur doit entrer son compte et son mot de passe; 2- L’utilisateur doit cliquer sur le bouton de connexion|
+|Nom|Josaphat Mayuba|
+| | |
+| | |
+|Objectif|L’administrateur de projet doit pouvoir définir le corpus à annoter (téléverser des documents)|
+|Référence au cahier des charges|SP[3.1]|
+|Technique|On téléverse un document et on vérifie qu’il est bien présent dans l’application|
+|Critère de succès|Après avoir téléverser le document et attendus le temps de téléversement, on vérifie la présence du texte dans le corpus|
+|Considérations particulières|Il faut être connecté à l’application en tant qu’administrateur de projet|
+|Nom|Damien Montmoulinex|
+| | |
+| | |
+|Objectif|Un administrateur de projet doit pouvoir téléverser des fichiers de type texte (.txt) qui eux seront convertis en fichier de type xml.|
+|Référence au cahier des charges|SP[3.2]|
+|Technique|Téléverser un fichier texte d’une machine locale dans l’annotator à partir de l’interface de gestion de corpus.|
+|Critère de succès|1-L’administrateur de projet a accédé à son projet; 2-L’administrateur de projet a accédé à l’interface de gestion de corpus; 3-L’administrateur de projet a téléversé un fichier texte dans son projet pour en créer un nouveau corpus;4-Un lecteur ou l’administrateur de projet peut accéder au nouveau corpus en format .xml.|
+|Considérations particulières|Au moins un administrateur de projet et un projet doivent avoir été créés. Aussi, l’administrateur de projet doit avoir été assigné au projet. Un fichier texte doit être disponible sur l’ordinateur local de l’administrateur de projet.|
+|Nom|Etienne Rossignol|
+| | |
+| | |
+|Objectif|L’administrateur de projet doit pouvoir définir les catégories du corpus.|
+|Référence au cahier des charges|SP[3.3]|
+|Technique|Ajouter ou supprimer des catégories dans le corpus à partir de l’interface de l’administrateur de corpus.|
+|Critère de succès|Après avoir ajouté ou supprimé une ou des catégories, vérifier les modifications dans l’interface de manipulation des données.|
+|Considérations particulières|L’administrateur de projet doit être connecté et être dans le corpus voulu.|
+|Nom|Etienne Rossignol|
+| | |
+| | |
+|Objectif|Sélectionner un fichier a annoté|
+|Référence au cahier des charges|SP[4.1]|
+|Technique|Un annotateur se connecte à son compte et sélectionne un fichier texte afin de l’afficher|
+|Critère de succès|Le fichier texte s’est affiché|
+|Considérations particulières|1- L’utilisateur est connecté en tant que annotateur; 2- L’annotateur doit avoir accès au projet et au dossier a annoté; 2- L’annotateur a été ajouté au projet par un administrateur de projet (il a aussi reçu des privilèges)|
+|Nom|Wisdom|
+| | |
+| | |
+|Objectif|Ajouter ou supprimer une annotation|
+|Référence au cahier des charges|SP[4.4]|
+|Technique|Un annotateur se connecte à son compte et sélectionne un fichier qu’il modifiera (annotation)|
+|Critère de succès|L’utilisateur a pu faire des modifications sur l’annotation du texte|
+|Considérations particulières|1- L’utilisateur est connecté en tant que annotateur; 2-l’annotateur doit avoir accès au projet et au dossier a annoté; 3- L’annotateur a été ajouté au projet par un administrateur de projet (il a aussi reçu des privilèges)|
+|Nom|Wisdom|
+| | |
+| | |
+|Objectif|Un lecteur doit pouvoir visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.|
+|Référence au cahier des charges|SP[5.1]|
+|Technique|Exécuter le scénario de test (4.5.1) du début à la fin|
+|Critère de succès|1-L’utilisateur a accédé à un corpus; 2-l’utilisateur a accédé à un texte en particulier; 3-l’utilisateur a visualisé les annotations et leurs catégories respectives; 4- toutes les anomalies identifiées ont été enregistrées.|
+|Considérations particulières|1- Au moins un corpus contenant un texte annoté a été enregistré; 2- l’utilisateur est connecté au site public à partir du web.|
+|Nom|Mélanie Bélisle-Leclerc|
+| | |
+| | |
+|Objectif|Un lecteur doit pouvoir télécharger un corpus - c’est-à-dire un fichier contenant tous les textes annotés du corpus (projet) cible - sur une machine locale.|
+|Référence au cahier des charges|SP[5.2]|
+|Technique|Télécharger un corpus sur une machine locale à partir de l’interface Projet.|
+|Critère de succès|Le fichier téléchargé est disponible sur la machine locale.|
+|Considérations particulières|1- Il faut être connecté à l’application en tant que lecteur; 2- au moins un corpus contenant un texte annoté est enregistré dans l’application.|
+|Nom|Mélanie Bélisle-Leclerc|
+| | |
+| | |
+|Objectif|L’application doit protéger et conserver les projets|
+|Référence au cahier des charges|SP [6.2]|
+|Technique|Avec un projet fictif, on essaie d’y accéder avec un compte non-autorisé et vérifie si l’application garde le projet après un premier travail|
+|Critère de succès|L’application retourne un message de validation ou de refus d'accès selon le cas|
+|Considérations particulières|Seul l’administrateur du système a un accès illimité, mais ses actions sur le système est traçable.|
+|Nom|Abdias Jean Pierre|
+| | |
+| | |
+|Objectif|L’application doit pouvoir refuser tout accès aux non-membres et donner les droits et privilèges appropriés selon l’utilisateur|
+|Référence au cahier des charges|SP[2.6.1]|
+|Technique|Avec deux comptes ayant des privilèges différents, tester les limites de chacun des comptes.|  
+|Critère de succès|L’application doit permet d’avoir le menu correspondant à l’utilisateur|
+|Considérations particulières|Il faut que ces deux comptes ne soient pas des comptes d’administrateur du système|
+|Nom|Abdias Jean Pierre|
+
+### 3.1.2  Tests de performance
+Les tests de performance ne sont pas détaillés à cette étape de la planification.  Ceux-ci pourront être mieux déterminés une fois les outils de développement et l’architecture de base choisis.
+
+### 3.1.3 Tests de données et d’intégrité de base de données
+Il est difficile d’identifier des tests de données et d’intégrité de la base de données à ce stade-ci de notre projet. La gestion des données ainsi que les outils de base de données ne sont pas encore définis. Des tests seront ajoutés lorsque la nature du système de gestion de base de données sera choisi. Pour l’instant, le focus est mis sur les tests fonctionnels.
+
+# 4. Cas de Tests
+## 4.1 Fonctionnement général
+### 4.1.1.1 Objet du test
+L’application doit être disponible sur le Web
+### 4.1.1.2 Références à l’inventaire des tests
+[TS[1.1]](https://github.com/iglewski/Annotator1/wiki/Plan-des-tests#21-fonctionnement-g%C3%A9n%C3%A9ral)
+### 4.1.1.3 Scénario de test
+par Damien
+
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+|1|Non|On utilise la commande curl|curl www.application.domaine|Non applicable|
+|2|Oui|On vérifie le résultat obtenu|Aucune|Le code HTML de la page d’accueil de l’application|
+
+### 4.1.2.1 Objet du test
+L’application doit prendre en compte les différents problèmes d’accès concurrents
+### 4.1.2.2 Références à l’inventaire des tests
+TS[1.2]
+### 4.1.2.3 Scénario de test 
+par Annick
+
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+|1|Non|L’utilisateur 1 se connecte à l’application|Nom d’utilisateur et mot de passe| |
+|2|Oui|L’utilisateur 2 se connecte également à l’application|Nom utilisateur et mot passe|1- Affichage de l’interface principal de l’application (cas normal) 2-Affichage de l’interface principal de l’application (cas d’erreur)|
+|3|Non|L’utilisateur 1 sélectionne un projet|Aucune| |
+|4|Non|L’utilisateur 2 sélectionne également un projet|Aucune| |
+|5|Non|L’utilisateur 1 sélectionne un document à annoter|Aucune| |
+|6|Non|L’utilisateur 2 sélectionne le même document que l’utilisateur|Aucune| |
+|7|Non|L’utilisateur 1 clique sur un mot et l’associer à une catégorie de son choix (annoter)|Aucune|
+|8|Oui|L’utilisateur 2 clique également sur un mot et l’associer à une catégorie de son choix (annoter)|Aucune|Mot annoté (cas normal et cas d’erreur)|
+
+### 4.1.3.1 Objet du test
+L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
+
+### 4.1.3.2 Références à l’inventaire des tests
+TS[1.3]
+### 4.1.3.3 Scénario de test
+par Annick
+
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Non|L’utilisateur se connecte à l’application|Nom d’utilisateur et mot de passe| |
+2|Non|L’utilisateur sélectionne un projet|Aucune| |
+3|Non|L’utilisateur sélectionne un document|Aucune| |
+4|Non|L’utilisateur clique sur le bouton statistique|Aucune| |
+5|Oui|L’utilisateur choisi les informations qu’il souhaite avoir par exemple le nombre de mots annotés dans le texte|Aucune|Affichage des statistiques (cas normal et cas d’erreur)|
+
+## 4.2  Gestion des utilisateurs
+par Josaphat
+
+### 4.2.1.1 Objet du test 
+Le système doit permettre à un utilisateur de créer un compte utilisateur avec des privilèges selon les rôles.
+
+### 4.2.1.2 Références à l’inventaire des tests
+TS[2.1]
+
+### 4.2.1.3 Scénario de test 
+
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Non|Cliquer sur le menu d’inscription|Aucune|La page d’inscription|
+2|Oui|Remplir le formulaire d’inscription|Nom, prénom, adresse courriel, mot de passe.|L’application vérifie les champs remplis par l’utilisateur|
+3|Oui|L’utilisateur clique veut s’enregistrer|Cliquer sur le bouton “S’enregistrer”|Informer à l’utilisateur qu’il est bien inscrit|Faire la valeur attendue de l'étape 3 et 4 de TS[2.2]|
+
+
+### 4.2.2.1 Objet du test
+L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe.
+
+### 4.2.2.2  Références à l’inventaire des tests
+TS[2.2]
+
+### 4.2.2.3 Scénario de test 
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Non|L’utilisateur clique sur le menu login|Aucune|La page de connexion contenant le formulaire de connexion|
+2|Oui|L’utilisateur rempli le formulaire de connexion|Nom et mot de passe|L’application vérifie les champs remplis par l’utilisateur|
+3|Oui|L’utilisateur veut se connecter|Cliquer sur le bouton “Se connecter”|Redirection vers la page d’accueil; création d’une session pour l’utilisateur|
+4|Oui|Demande des privileges|Faire une demande au gestionnaire du projet ou du système.|Obtenir des privileges|
+
+## 4.3 Gestion des projets
+par Damien et Etienne
+
+### 4.3.1.1 Objet du test
+L’administrateur de projet doit pouvoir définir le corpus à annoter (téléverser des documents).
+
+### 4.3.1.2 Références à l’inventaire des tests
+TS[3.1]
+
+### 4.3.1.3 Scénario de test
+par Damien
+
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Non|Se connecter à l’application avec un compte “Administrateur de projet”|Login et password de l’administrateur de projet| |
+2|Non|Création d’un nouveau corpus|Saisir le nom du nouveau corpus à annoter| |
+3|Oui|Téléverser les documents|Le chemin des documents sur la machine source du téléversement|1-Succès lors du téléversement du fichier + Texte présent dans le corpus (Cas d’erreur) 2-Succès lors du téléversement du fichier + Texte présent dans le corpus (Nominal)|
+
+### 4.3.2.1 Objet du test
+Un administrateur de projet doit pouvoir téléverser des fichiers de type texte (.txt) qui eux seront convertis en fichier de type xml.
+
+### 4.3.2.2 Références à l’inventaire des tests
+TS[3.2]
+
+### 4.3.2.3 Scénario de test 
+par Etienne
+
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Non|Cliquer sur le projet cible|Cliquer sur le projet cible| |
+2|Oui|Ouvrir l’interface de téléversement en cliquant sur “Télécharger”|Le chemin du fichier sur la machine locale|L’interface de téléversement|
+3|Oui|Téléverser le fichier texte|Cliquer le bouton «Téléverser»|“Téléchargement effectué avec succès”|
+4|Oui|Vérification de la présence du fichier téléversé sur la machine cible|Aucune|Document cible apparaissant dans le projet.|
+
+### 4.3.3.1 Objet du test
+L’administrateur de projet doit pouvoir définir les catégories du corpus.
+
+### 4.3.3.2 Références à l’inventaire des tests
+TS[3.3]
+
+### 4.3.3.3 Scénario de test 
+par Etienne
+
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Non|Ouverture du corpus cible|Double clique sur le corpus cible| |
+2|Oui|Ouvrir l’interface de l’administrateur du corpus|Clique sur le gestionnaire de corpus| |
+3|Oui|Ajouter ou supprimer une catégorie.|Clique sur ajout/suppression de catégories|Succès lors du téléversement du fichier + Texte présent dans le corpus (cas d’erreur et cas nominal)|
+4|Oui|Vérification de la présence des modifications de catégorie appliquées.|Aucune| |
+
+## 4.4 Annotation des documents 
+par Wisdom
+
+### 4.4.1.1 Objet du test
+L'utilisateur doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet
+
+### 4.4.1.2 Références à l’inventaire des tests
+TS[4.1]
+
+### 4.4.1.3 Scénario de test 
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Non|Parcourir la liste des fichiers de texte|Aucune| |
+2|Oui|Cliquer sur un fichier|Aucune|Le document annoté apparaît à l’écran|
+3|Non|Affichage du fichier texte|Aucune| |
+
+### 4.4.2.1 Objet du test
+Le logiciel doit permettre à un utilisateur autorisé de supprimer une annotation existante ou ajouter une nouvelle annotation
+
+### 4.4.2.2  Références à l’inventaire des tests
+TS[4.4]
+
+### 4.4.2.3 Scénario de test
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Non|Cliquer sur le texte|Aucune| |
+2|Oui|Cliquer sur ajouter annotation|Aucune| |
+3|Non|Ajout d’annotation|Aucune|Le texte apparaît comme annoté|
+4|Oui|Enregistrements des modifications|Aucune| |
+
+### 4.4.3.1 Objet du test
+Supprimer une annotation
+
+### 4.4.3.2  Références à l’inventaire des tests
+TS[4.4]
+
+### 4.4.3.3  Scénario de test
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Non|Cliquer sur le texte|Aucune| |
+2|Non|Cliquer l’annotation|Aucune| |
+3|Non|Effacer toute l’annotation / Cliquer sur supprimer l’annotation|Aucune| |
+4|Oui|Confirmation de la suppression de l’annotation|Aucune| |
+5|Oui|Suppression et enregistrement|Aucune| |
+
+## 4.5  Consultation et téléchargement des documents 
+par Mélanie
+
+### 4.5.1.1 Objet du test
+Un lecteur doit pouvoir consulter un corpus ou un texte.
+
+### 4.5.1.2 Références à l’inventaire des tests
+TS[5.1]
+
+### 4.5.1.3 Scénario de test 
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+|1|Oui|Cliquer sur le corpus cible|Aucune|L’interface corpus|
+2|Oui|Sélectionner le texte cible|Aucune|L’interface texte avec le texte cible et ses annotations|
+3|Oui|Visualiser un minimum de trois annotations.|Aucune|L’interface texte avec le texte et ses annotations|
+
+### 4.5.2.1 Objet du test
+Un lecteur doit pouvoir télécharger un texte annoté sur la machine locale.
+
+### 4.5.2.2 Références à l’inventaire des tests
+TS[5.2]
+
+### 4.5.2.3 Scénario de test 
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Non|Ouverture du corpus cible|Double clique sur le corpus cible|Double clique sur le corpus cible|Ouverture du corpus cible|
+2|Non|Sélection du texte cible|Clique sur le texte cible|Aucune|
+3|Oui|Ouvrir l’interface de téléchargement|Le chemin du téléchargement sur la machine locale|Interface de téléchargement
+4|Oui|Télécharger|Cliquer sur le bouton “Télécharger”|“Téléchargement effectué avec succès”|
+5|Oui|Vérification de la présence du document téléversé sur la machine cible|Aucune|Document cible apparaissant sur la machine locale.|
+
+### 4.5.3.1 Objet du test
+Un lecteur doit pouvoir télécharger un corpus sur la machine locale.
+
+### 4.5.3.2 Références à l’inventaire des tests
+TS[5.2]
+
+### 4.5.3.3 Scénario de test 
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Non|Sélection du corpus cible|Clique sur le corpus cible|Interface de téléchargement|
+2|Oui|Ouvrir l’interface de téléchargement en cliquant sur “Télécharger”|Le chemin du téléchargement sur la machine local|“Téléchargement effectué avec succès”|
+3|Oui|Télécharger|Cliquer sur le bouton “Télécharger”|Fichier cible (corpus) avec tous ses sous-fichiers (textes) apparaissant sur la machine locale.|
+4|Oui|Vérification de la présence du fichier et de ses documents téléversé sur la machine cible|Aucune|Interface de téléchargement|
+
+## 4.6 Sécurité 
+par Abdias
+
+### 4.6.1.1 Objet du test
+Le système doit permettre à un utilisateur de créer un compte utilisateur avec des privilèges selon les rôles et de pouvoir accéder à l’application avec ses identifiants. (Normal Flow)
+
+### 4.6.1.2 Références à l’inventaire des tests
+TS[6.1]
+
+### 4.6.1.3 Scénario de test 
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Non|Ouvrir la page d'accueil|l’URL de l’application|La page d’accueil avec les champs de connexion|
+2|Oui|Entrer ses identifiants|Nom d’utilisateur et mot de passe|Confirmation d’acces|
+3|Oui|Accéder aux documents et fonctionnalités appropriés|Cliquer sur un document pré-autorisé|Documents disponibles|
+
+### 4.6.2.1 Objet du test
+L’application doit permettre de gérer les accès et les restrictions aux projets et doc.
+
+### 4.6.2.2 Références à l’inventaire des tests
+TS[6.2]
+
+### 4.6.2.3 Scénario de test 
+|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
+|------|------|------|------|------|
+1|Oui|Accéder à son compte|Vérification des documents disponibles|Visualiser le document sélectionné|
+2|Oui|Sélectionner le document|Clique sur le fichier|L’acces au document|
+3|Oui|Pouvoir manipuler le document accéder|Les différentes manipulations du document selon le privilege|Le système enregistre les dernières modifications|
+
+# 5. Outils de tests
+L’avancement du projet et de l’élaboration des tests, au moment de la rédaction de ce plan de test, ne permet pas de faire une présentation, ou énumération, exhaustive des outils de tests. Cependant, il est possible d’évoquer quelques outils qui seront potentiellement utilisés. Le langage pressenti pour le développement de l’application est JavaScript, de ce fait, le framework de test pourrait être QUnit. Pour les tests de performances, Apache JMeter, est un logiciel écrit en Java permettant d’effectuer des tests de charges ou autres tests de performances. SonarQube permettra d’assurer en continu la qualité du code écrit. Pour le test plus automatique des interfaces graphiques et des enchaînements de celles-ci, il existe l’outil Selenium. D’autres outils de tests pourront être utilisés pour la suite du projet.
+
+* [Selenium](http://www.seleniumhq.org/)
+* [SonarQube](https://www.sonarqube.org/)
+* [QUnit](https://qunitjs.com/)
+* [Apache JMeter](http://jmeter.apache.org/)
+
+# 6. Jalons du projet / Agenda pour les tests 
+
+|Activité|Effort|Début|Fin|
+|------|------|------|------|
+|Planification des tests| |18 Septembre 2017|24 Septembre 2017|
+|Conception des tests| |25 Septembre 2017|02 Octobre 2017|
+|Implémentation des tests| |24 Octobre 2017|01 Novembre 2017|
+|Exécution des tests| |01 Decembre 2017|08 Decembre 2017|
+|Évaluation des tests| |09 Decembre 2017|20 Décembre 2017|
+
+# 7. Résumé des résultats des tests
+Cette section sera à compléter ultérieurement, une fois les tests effectués.
+
+# 8. Identification des artéfacts
+
+|Document|Disponibilité|Revu|Ressource|Notes|
+|------|------|------|------|------|
+|Spécification des exigences|Oui| |[Cahier des charges v1.0](https://github.com/iglewski/UQO-Annotator/wiki/Cahier-des-charges)| |
+|Spécification des cas d’utilisation|Partielle| |[Cahier des charges v1.0](https://github.com/iglewski/UQO-Annotator/wiki/Cahier-des-charges)| |
+|Réalisation des cas d’utilisation|Partielle| | [Cahier des charges v1.0](https://github.com/iglewski/UQO-Annotator/wiki/Cahier-des-charges)| |
+|Prototype d’interface utilisateur|Non| | |À faire|
+|Architecture logicielle|Non| | |À faire dans une étape ultérieure du projet|
+|Plan de développement logiciel|Non| | | |
+
+# 9. Biens livrables
+
+|Élément livrable|Auteur(s)|Destinataire(s)|Date de livraison|
+|------|------|------|------|
+Plan de tests|Équipe 1|Prof. Iglewski|2 octobre 2017|
+Description des tests|Équipe 1|Prof. Iglewski|30 octobre 2017*|
+Journal d’exécution des tests initial|Équipe 1|Prof. Iglewski, équipe 1|27 octobre 2017*|
+Rapport d’anomalies initial|Équipe 1|Prof. Iglewski, équipe 1|27 octobre 2017*|
+|Journaux de d’exécution des tests subséquents|Équipe 1|Prof. Iglewski, équipe 1|À chaque semaine suivant le premier journal*|
+|Rapports d’anomalies subséquents|Équipe 1|Prof. Iglewski, équipe 1|À chaque semaine suivant le premier rapport*|
+
+\* Sujet à changement
+
+
+-->
+
+
+
+
