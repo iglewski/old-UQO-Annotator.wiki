@@ -1,8 +1,10 @@
-# 1. Tests unitaires
+# A. Tests unitaires
 
-1.1 Connexion et authentification
+## 6. Sécurité
 
-1.1.1 Connexion au serveur
+### 6.1 Connexion et authentification
+
+6.1.1 Connexion au serveur
 
 <table>
 <tr>
@@ -27,7 +29,7 @@
 </tr>
 </table>
 
-1.1.1.a Scénario de test
+6.1.1.a Scénario de test
 
 <table>
 <tr>
@@ -60,7 +62,7 @@
 </tr>
 </table> 
 
-1.1.1.b Scénario de test
+6.1.1.b Scénario de test
 
 <table>
 <tr>
