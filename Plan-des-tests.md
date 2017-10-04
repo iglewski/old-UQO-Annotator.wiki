@@ -25,7 +25,7 @@
 </tr>
 </table>
 
-6.2.a Scénario de test
+1.1.a Scénario de test
 
 <table>
 <tr>
@@ -47,7 +47,7 @@
 <td> Oui </td>
 <td>L’utilisateur 2 se connecte également à l’application</td>
 <td> Identifiant et mot de passe valides.</td>
-<td></td>
+<td>Confirmation que l'utilisateur 2 est connecté.</td>
 </tr>
 <tr>
 <td> 3 </td>
@@ -59,9 +59,23 @@
 <tr>
 <td> 4 </td>
 <td> Non</td>
-<td>À compléter</td>
+<td>L’utilisateur 1 sélectionne le même projet</td>
 <td></td>
 <td></td>
+</tr>
+<tr>
+<td> 5 </td>
+<td> Non</td>
+<td>L’utilisateur 1 sélectionne un document à annoter</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td> 6 </td>
+<td> Oui</td>
+<td>L’utilisateur 2 sélectionne le même  document que l'utilisateur 1</td>
+<td></td>
+<td>L'application signale que le document est déjà utilisé.</td>
 </tr>
 </table> 
 
