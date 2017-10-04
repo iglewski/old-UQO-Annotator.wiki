@@ -48,7 +48,7 @@
 <td> 2 </td>
 <td> Oui </td>
 <td> Authentifier l'utilisateur</td>
-<td> Identifiant et mot de passe valide.</td>
+<td> Identifiant et mot de passe valides.</td>
 <td>Confirmation que l'utilisateur est connecté.</td>
 </tr>
 <tr>
@@ -57,6 +57,32 @@
 <td> Fermer la session </td>
 <td></td>
 <td>Confirmation que l'utilisateur est disconnecté.</td>
+</tr>
+</table> 
+
+1.1.1.b Scénario de test
+
+<table>
+<tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> Oui </td>
+<td>Initier la connexion au serveur</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td> 2 </td>
+<td> Oui </td>
+<td> Authentifier l'utilisateur</td>
+<td> Identifiant ou mot de passe invalide.</td>
+<td>Confirmation que l'utilisateur n'a pas été connecté.</td>
 </tr>
 </table> 
 
