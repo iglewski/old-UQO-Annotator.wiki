@@ -19,7 +19,7 @@
 
     ``6.`` [Sécurité](#securite)
 
-    ``6.1.`` [Connexion](#connexion)
+    ``6.1.`` [Connexion et authentification](#connexion)
 
     ``6.2.`` [L'accès au documents](#acces)
 
@@ -117,9 +117,9 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 ## 6. Sécurité
 
 <a name="connexion"></a>
-**6.1.** Connexion
+**6.1.** Connexion et authentification
 
-**6.1.1.** L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe.
+**6.1.1.** L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
 
 **6.1.2.** L’application doit permettre de restaurer le mot de passe en cas de perte.
 
