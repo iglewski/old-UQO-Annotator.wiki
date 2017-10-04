@@ -17,7 +17,7 @@
 </tr>
 <tr>
 <td>Critère de succès:</td>
-<td>Connexion établie seulement si les données valides.</td>
+<td>Deux utilisateurs peuvent utiliser simultanément l’application.</td>
 </tr>
 <tr>
 <td>Considérations particulières:</td>
