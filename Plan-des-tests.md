@@ -11,7 +11,7 @@
 </tr>
 <tr>
 <td>Références:</td>
-<td>1.1</td>
+<td>6.1.1</td>
 </tr>
 <tr>
 <td>Technique:</td>
