@@ -1,8 +1,9 @@
+
 # I. Tests unitaires
 
 ## 1. Fonctionnement général
 
-_Test 1.1 Accès à l’application._
+#### _Test 1.1 Accès à l’application._
 
 <table>
 <tr>
@@ -27,7 +28,7 @@ _Test 1.1 Accès à l’application._
 </tr>
 </table>
 
-1.1.a Scénario de test
+##### 1.1.a Scénario de test
 
 <table>
 <tr>
@@ -53,6 +54,8 @@ _Test 1.1 Accès à l’application._
 </tr>
 </table> 
 
+### _Test 1.2 Accès concurrent._
+
 <table>
 <tr>
 <td>Objectif:</td>
@@ -76,7 +79,7 @@ _Test 1.1 Accès à l’application._
 </tr>
 </table>
 
-1.1.a Scénario de test
+1.2.a Scénario de test
 
 <table>
 <tr>
@@ -127,6 +130,73 @@ _Test 1.1 Accès à l’application._
 <td>L’utilisateur 2 sélectionne le même  document que l'utilisateur 1</td>
 <td></td>
 <td>L'application signale que le document est déjà utilisé.</td>
+</tr>
+</table> 
+
+## 2. Administrateur du système
+
+#### _Test 2.2 Ajout d'administrateur de projet._
+
+<table>
+<tr>
+<td>Objectif:</td>
+<td>Vérifier l’ajout de plusieurs administrateurs de projet à un projet d’annotation.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>2.1, 7.6</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>L'ajout du deuxième administrateur doit échouer.</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td></td>
+</tr>
+</table>
+
+_Test 2.1.a Scénario de test_
+
+<table>
+<tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> Non</td>
+<td>Créer un nouveau projet d'annotation</td>
+<td>Nom de projet.</td>
+<td></td>
+</tr>
+<tr>
+<td> 2 </td>
+<td> Non</td>
+<td>Ajouter un administrateur de projet au projet</td>
+<td>Identifiant de l'administrateur de projet</td>
+<td></td>
+</tr>
+<tr>
+<td> 3 </td>
+<td> Oui </td>
+<td>Ajouter un autre administrateur de projet au projet</td>
+<td>Identifiant de l'administrateur de projet</td>
+<td>L'ajout devrait échouer.</td>
+</tr>
+<tr>
+<td> 4 </td>
+<td> Non</td>
+<td>Supprimer le projet</td>
+<td>ID de projet</td>
+<td></td>
 </tr>
 </table> 
 
@@ -220,23 +290,6 @@ _Test 6.1.1 Connexion au serveur_
 
 <!--
 
-| | |
-|-----------|------------|
-|Objectif   |L’application doit être disponible sur le Web  |
-|Référence au cahier des charges  |[SP[1.1]](https://github.com/iglewski/UQO-Annotator/wiki/Cahier-des-charges#1-fonctionnement-g%C3%A9n%C3%A9ral)  |
-|Technique  |On utilise la commande Linux curl  |
-|Critère de succès  |Si la commande curl retourne le code HTML de l’application  |
-|Considérations particulières  |La machine d’où est effectué le test doit avoir accès à internet  |
-|Nom  |Damien Montmoulinex  |
-| | |
-| | |
-|Objectif|L’application doit prendre en compte les différents problèmes d’accès concurrents|
-|Référence au cahier des charges|SP[1.2]|
-|Technique|Deux utilisateurs se connectent et annotent simultanément le même texte, on vérifie que les deux utilisateurs travaillent sans problème.|
-|Critère de succès|Deux utilisateurs peuvent utiliser simultanément l’application|
-|Considérations particulières|1-Les utilisateurs doivent avoir accès au projet et au document à annoter 2-Les utilisateurs se connectent via le web à partir de deux périphériques différents|
-|Nom|Annick Bouyom|
-| | |
 | | |
 |Objectif|L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.|
 |Référence au cahier des charges|SP[1.3]|
