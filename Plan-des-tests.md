@@ -200,6 +200,12 @@
 </tr>
 </table> 
 
+## 3. Administrateur de projet
+
+## 4. Annotateur
+
+## 5. Lecteur
+
 ## 6. Sécurité
 
 ### 6.1 Connexion et authentification
