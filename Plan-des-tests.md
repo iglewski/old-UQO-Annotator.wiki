@@ -2,6 +2,57 @@
 
 ## 1. Fonctionnement général
 
+_Test 1.1 Accès à l’application._
+
+<table>
+<tr>
+<td>Objectif:</td>
+<td>Vérifier l'accès à l’application sur le Web.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>1.1</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant la commande curl.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>Succès si la commande curl retourne le code HTML de l’application.</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td>La machine d’où est effectué le test doit avoir accès à internet.</td>
+</tr>
+</table>
+
+1.1.a Scénario de test
+
+<table>
+<tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> Non</td>
+<td>curl www.domaine.application</td>
+<td>Identifiant et mot de passe valides.</td>
+<td></td>
+</tr>
+<tr>
+<td> 2 </td>
+<td> Oui </td>
+<td>L’utilisateur 2 se connecte également à l’application</td>
+<td></td>
+<td>Le code HTML de la page d’accueil de l’application</td>
+</tr>
+</table> 
+
 <table>
 <tr>
 <td>Objectif:</td>
@@ -83,12 +134,12 @@
 
 ### 6.1 Connexion et authentification
 
-6.1.1 Connexion au serveur
+_Test 6.1.1 Connexion au serveur_
 
 <table>
 <tr>
 <td>Objectif:</td>
-<td>L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.</td>
+<td>Tester le mécanisme d’authentification des utilisateurs.</td>
 </tr>
 <tr>
 <td>Références:</td>
