@@ -325,6 +325,8 @@ d’utilisateur visible</td>
 </tr>
 </table>
 
+##### Scénario de test 6.1.2.a
+
 <table>
 <tr>
 <th>Étape</th>
