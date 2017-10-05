@@ -294,6 +294,78 @@
 </tr>
 </table> 
 
+#### _Test 6.1.2 Restauration du mot de passe_
+
+<table>
+<tr>
+<td>Objectif:</td>
+<td>Vérifier s’il est possible pour un utilisateur de
+restaurer son mot de passe en cas de perte.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>6.1.2</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>1. L’utilisateur a reçu le courriel contenant le lien de
+réinitialisation du mot de passe à l’adresse spécifiée.<br/>
+2. L’utilisateur parvient à se connecter avec son nouveau
+mot de passe une fois celui-ci réinitialisé; il est redirigé sur
+la page d’accueil du programme, avec son nom
+d’utilisateur visible</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td>Ne pas utiliser de vrais utilisateurs.</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> Oui </td>
+<td>Sélectionner l’option pour restaurer le mot de passe</td>
+<td></td>
+<td>Affichage du formulaire de restauration de mot
+passe</td>
+</tr>
+<tr>
+<td> 2 </td>
+<td> Oui </td>
+<td>Entrer l'adresse courriel et envoyer le formulaire</td>
+<td>L'adresse courriel de l'utilisateur</td>
+<td>Réception d'un courriel contenant un lien pour réinitialiser le mot de
+passe envoyé à l’adresse courriel entrée</td>
+</tr>
+<tr>
+<td> 3 </td>
+<td> Oui </td>
+<td>Sélectionner le formulaire indiqué dans le courriel</td>
+<td></td>
+<td>Affichage du formulaire de saisie de mot passe</td>
+</tr>
+<tr>
+<td> 4 </td>
+<td> Oui </td>
+<td>Entrer le mot de passe et envoyer le formulaire</td>
+<td>Le nouveau mot de passe</td>
+<td>Affichage de la page bienvenue de l'application.</td>
+</tr>
+</table> 
+
+
 <!--
 
 | | |
