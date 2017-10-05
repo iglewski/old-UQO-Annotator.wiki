@@ -28,7 +28,7 @@
 </tr>
 </table>
 
-##### 1.1.a Scénario de test
+##### Scénario de test 1.1.a
 
 <table>
 <tr>
@@ -54,7 +54,7 @@
 </tr>
 </table> 
 
-### _Test 1.2 Accès concurrent._
+#### _Test 1.2 Accès concurrent._
 
 <table>
 <tr>
@@ -79,7 +79,7 @@
 </tr>
 </table>
 
-1.2.a Scénario de test
+##### Scénario de test 1.2.a
 
 <table>
 <tr>
@@ -160,7 +160,7 @@
 </tr>
 </table>
 
-_Test 2.1.a Scénario de test_
+##### Scénario de test 2.2.a
 
 <table>
 <tr>
@@ -204,7 +204,7 @@ _Test 2.1.a Scénario de test_
 
 ### 6.1 Connexion et authentification
 
-_Test 6.1.1 Connexion au serveur_
+#### _Test 6.1.1 Connexion au serveur_
 
 <table>
 <tr>
@@ -229,7 +229,7 @@ _Test 6.1.1 Connexion au serveur_
 </tr>
 </table>
 
-6.1.1.a Scénario de test
+##### Scénario de test 6.1.1.a
 
 <table>
 <tr>
@@ -262,7 +262,7 @@ _Test 6.1.1 Connexion au serveur_
 </tr>
 </table> 
 
-6.1.1.b Scénario de test
+##### Scénario de test 6.1.1.b
 
 <table>
 <tr>
