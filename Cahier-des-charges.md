@@ -7,23 +7,23 @@
 1. [Introduction](#introduction)
 2. [Spécification des exigences](#exigences)
 
-    ``1.`` [Fonctionnement général](#fonctionnement)
+    ``2.1`` [Fonctionnement général](#fonctionnement)
 
-    ``2.`` [Administrateur du système](#admin)
+    ``2.2`` [Administrateur du système](#admin)
 
-    ``3.`` [Administrateur de projet](#projet)
+    ``2.3`` [Administrateur de projet](#projet)
 
-    ``4.`` [Annotateur](#annotateur)
+    ``2.4`` [Annotateur](#annotateur)
 
-    ``5.`` [Lecteur](#lecteur)
+    ``2.5`` [Lecteur](#lecteur)
 
-    ``6.`` [Sécurité](#securite)
+    ``2.6`` [Sécurité](#securite)
 
-    ``6.1.`` [Connexion et authentification](#connexion)
+           ``2.6.1`` [Connexion et authentification](#connexion)
 
-    ``6.2.`` [L'accès au documents](#acces)
+           ``2.6.2`` [L'accès au documents](#acces)
 
-    ``7.`` [Interfaces externes](#interfaces)
+    ``2.7`` [Interfaces externes](#interfaces)
 
 3. [Glossaire](#glossaire)
 
