@@ -19,9 +19,9 @@
 
     ``2.6`` [Sécurité](#securite)
 
-            **2.6.1** [Connexion et authentification](#connexion)
+    **2.6.1** [Connexion et authentification](#connexion)
 
-            **2.6.2** [L'accès au documents](#acces)
+    **2.6.2** [L'accès au documents](#acces)
 
     ``2.7`` [Interfaces externes](#interfaces)
 
