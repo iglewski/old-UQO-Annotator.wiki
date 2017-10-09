@@ -1,6 +1,8 @@
 
 # I. Tests unitaires
 
+Attention: Les points de contrôle indiquent les endroits où vous devez comparer les résultats obtenus par vos tests et les valeurs attendues, représentant une exécution sans problèmes.
+
 ## 1. Fonctionnement général
 
 #### _Test 1.1 Accès à l’application._
@@ -130,6 +132,64 @@
 <td>L’utilisateur 2 sélectionne le même  document que l'utilisateur 1</td>
 <td></td>
 <td>L'application signale que le document est déjà utilisé.</td>
+</tr>
+</table> 
+
+#### _Test 1.4 Accès aux statistiques sur les documents annotés._
+
+<table>
+<tr>
+<td>Objectif:</td>
+<td>Vérifier l'accès aux statistiques sur les documents annotés.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>1.4</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>Affichage des statistiques.</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td>Ne pas utiliser de vrais utilisateurs.</td>
+</tr>
+</table>
+
+##### Scénario de test 1.4.a
+
+<table>
+<tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> Non</td>
+<td>Un utilisateur lecteur  sélectionne un projet</td>
+<td>L'identifiant de projet</td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td> Non</td>
+<td>Le même utilisateur sélectionne un document de ce projet</td>
+<td>L'identifiant de document</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Oui</td>
+<td>L’utilisateur clique sur le bouton statistiques</td>
+<td></td>
+<td>Page HTML avec les statistiques</td>
 </tr>
 </table> 
 
@@ -371,14 +431,6 @@ passe envoyé à l’adresse courriel entrée</td>
 <!--
 
 | | |
-|Objectif|L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.|
-|Référence au cahier des charges|SP[1.3]|
-|Technique|Suivre les étapes du scénario|
-|Critère de succès|Affichage des statistiques|
-|Considérations particulières|L’utilisateur doit avoir accès à un projet ainsi qu'à un document dans le projet|
-|Nom|Annick Bouyom|
-| | |
-| | |
 |Objectif|Le système doit permettre à un utilisateur de créer un compte utilisateur avec des privilèges selon les rôles.|
 |Référence au cahier des charges|SP[2.1]|
 |Technique|Cliquer sur le bouton d’inscription.|
@@ -475,51 +527,7 @@ Il est difficile d’identifier des tests de données et d’intégrité de la b
 
 # 4. Cas de Tests
 ## 4.1 Fonctionnement général
-### 4.1.1.1 Objet du test
-L’application doit être disponible sur le Web
-### 4.1.1.2 Références à l’inventaire des tests
-[TS[1.1]](https://github.com/iglewski/Annotator1/wiki/Plan-des-tests#21-fonctionnement-g%C3%A9n%C3%A9ral)
-### 4.1.1.3 Scénario de test
-par Damien
 
-|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
-|------|------|------|------|------|
-|1|Non|On utilise la commande curl|curl www.application.domaine|Non applicable|
-|2|Oui|On vérifie le résultat obtenu|Aucune|Le code HTML de la page d’accueil de l’application|
-
-### 4.1.2.1 Objet du test
-L’application doit prendre en compte les différents problèmes d’accès concurrents
-### 4.1.2.2 Références à l’inventaire des tests
-TS[1.2]
-### 4.1.2.3 Scénario de test 
-par Annick
-
-|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
-|------|------|------|------|------|
-|1|Non|L’utilisateur 1 se connecte à l’application|Nom d’utilisateur et mot de passe| |
-|2|Oui|L’utilisateur 2 se connecte également à l’application|Nom utilisateur et mot passe|1- Affichage de l’interface principal de l’application (cas normal) 2-Affichage de l’interface principal de l’application (cas d’erreur)|
-|3|Non|L’utilisateur 1 sélectionne un projet|Aucune| |
-|4|Non|L’utilisateur 2 sélectionne également un projet|Aucune| |
-|5|Non|L’utilisateur 1 sélectionne un document à annoter|Aucune| |
-|6|Non|L’utilisateur 2 sélectionne le même document que l’utilisateur|Aucune| |
-|7|Non|L’utilisateur 1 clique sur un mot et l’associer à une catégorie de son choix (annoter)|Aucune|
-|8|Oui|L’utilisateur 2 clique également sur un mot et l’associer à une catégorie de son choix (annoter)|Aucune|Mot annoté (cas normal et cas d’erreur)|
-
-### 4.1.3.1 Objet du test
-L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
-
-### 4.1.3.2 Références à l’inventaire des tests
-TS[1.3]
-### 4.1.3.3 Scénario de test
-par Annick
-
-|Étape|Point de contrôle?|Description|Valeur à saisir|Valeur attendue|
-|------|------|------|------|------|
-1|Non|L’utilisateur se connecte à l’application|Nom d’utilisateur et mot de passe| |
-2|Non|L’utilisateur sélectionne un projet|Aucune| |
-3|Non|L’utilisateur sélectionne un document|Aucune| |
-4|Non|L’utilisateur clique sur le bouton statistique|Aucune| |
-5|Oui|L’utilisateur choisi les informations qu’il souhaite avoir par exemple le nombre de mots annotés dans le texte|Aucune|Affichage des statistiques (cas normal et cas d’erreur)|
 
 ## 4.2  Gestion des utilisateurs
 par Josaphat
