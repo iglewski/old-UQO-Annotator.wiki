@@ -381,7 +381,9 @@ d’utilisateur visible</td>
 </tr>
 <tr>
 <td>Considérations particulières:</td>
-<td>Ne pas utiliser de vrais utilisateurs.</td>
+<td>Ne pas utiliser de vrais utilisateurs.<br/>
+L’utilisateur (peu importe le type) doit posséder un compte actif.
+</td>
 </tr>
 </table>
 
