@@ -262,6 +262,63 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 ## 3. Administrateur de projet
 
+#### _Test 3.3 Création d’un utilisateur de type Annotateur_
+
+<table>
+<tr>
+<td>Objectif:</td>
+<td>Vérifier s’il est possible pour un administrateur de projet
+de créer un nouvel utilisateur de type Annotateur.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>2.3.3</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>Le nouvel annotateur se retrouve dans la liste des annotateurs du projet.</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td>Ne pas utiliser de vrais utilisateurs.<br/>
+L'utilisateur à ajouter a déjà un compte.
+</td>
+</tr>
+</table>
+
+##### Scénario de test 3.3.a
+
+<table>
+<tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td>Non.</td>
+<td>Un administrateur de projet se connecte au serveur</td>
+<td>Identifiant et mot de passe valides</td>
+<td></td>
+</tr>
+<tr>
+<td> 2 </td>
+<td>Oui</td>
+<td>L'administrateur de projet envoie une demande d'ajout d'un
+    annotateur au projet.</td>
+<td>Identifiant et mot de passe valides de l'annotateur à ajouter<br/>
+    Identifiant de projet
+</td>
+<td>Confirmation que l'utilisateur est ajouté comme annotateur.</td>
+</tr>
+</table> 
+
 ## 4. Annotateur
 
 ## 5. Lecteur
