@@ -4,35 +4,36 @@
 2017-09-19|1.0|Création du document|Groupes 1, 2, 3|
 
 # Table des matières
-1. [Introduction](#introduction)
-2. [Spécification des exigences](#exigences)
+I. [Introduction](#introduction)
 
-    ``2.1`` [Fonctionnement général](#fonctionnement)
+II. [Spécification des exigences](#exigences)
 
-    ``2.2`` [Administrateur du système](#admin)
+  1. [Fonctionnement général](#fonctionnement)
 
-    ``2.3`` [Administrateur de projet](#projet)
+  2. [Administrateur du système](#admin)
 
-    ``2.4`` [Annotateur](#annotateur)
+  3. [Administrateur de projet](#projet)
 
-    ``2.5`` [Lecteur](#lecteur)
+  4. [Annotateur](#annotateur)
 
-    ``2.6`` [Sécurité](#securite)
+  5. [Lecteur](#lecteur)
 
-    ``2.6.1`` [Connexion et authentification](#connexion)
+  6. [Sécurité](#securite)
 
-    ``2.6.2`` [L'accès au documents](#acces)
+  `` `` 6.1. [Connexion et authentification](#connexion)
 
-    ``2.7`` [Interfaces externes](#interfaces)
+  `` `` 6.2. [L'accès au documents](#acces)
 
-3. [Glossaire](#glossaire)
+  7. [Interfaces externes](#interfaces)
 
-4. [Contraintes d’ordre général](#contraintes)
+III. [Glossaire](#glossaire)
 
-5. [Évolution de l'application](#evolution)
+IV. [Contraintes d’ordre général](#contraintes)
+
+V. [Évolution de l'application](#evolution)
 
 <a name="introduction"></a>
-# Introduction
+# I Introduction
 L'application UQO-annotator permettra de modifier des fichiers .xmi avec annotations produites par l'outil [cTakes](http://ctakes.apache.org/) ([exemple](inputData.xml) d'un fichier produit par cTakes) ou annoter des fichiers texte. Dans son fonctionnement, UQO-annotator sera similaire à l'outil [brat](http://brat.nlplab.org/index.html). Ses fonctionnalités incluent création/suppression de catégories, création/suppression d'annotations, gestion d'annotateurs par projet.
 
 Dans l’application, un projet n’est autre qu’un corpus de fichiers texte. Chaque projet possède ses propres catégories d’annotations. Une annotation peut être définie dans une ou plusieurs catégories.
@@ -44,16 +45,16 @@ Une utilisation future de l’application pourrait exploiter les bénéfices de 
 On suppose qu’un utilisateur type n’a pas nécessairement d’expertise particulière en informatique et le logiciel doit donc être assez intuitif.
 
 <a name="exigences"></a>
-# Spécification des exigences
+# II Spécification des exigences
 
 <a name="fonctionnement"></a>
-## 2.1 Fonctionnement général
+## 1. Fonctionnement général
 
-**2.1.1** L’application doit être disponible sur le web.
+**1.1.** L’application doit être disponible sur le web.
 
-**2.1.2** L’application doit prendre en compte les différents problèmes d’accès concurrent.
+**1.2.** L’application doit prendre en compte les différents problèmes d’accès concurrent.
 
-**2.1.3** On distingue quatre types d’utilisateurs pour cette application.
+**1.3.** On distingue quatre types d’utilisateurs pour cette application.
 
 | Utilisateurs  | Fonctions |
 | ------------- | ------------- |
@@ -64,21 +65,21 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 <p align="center">Table: Rôles des utilisateurs</p>
 
 
-**2.1.4** L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
+**1.4.** L’application doit offrir la possibilité de consulter les statistiques sur les documents annotés.
 
 <a name="admin"></a>
-## 2.2 Administrateur du système
+## 2. Administrateur du système
 
-**2.2.1** Il doit pouvoir créer un compte d'administrateur de projet pour chaque projet.
+**2.1.** Il doit pouvoir créer un compte d'administrateur de projet pour chaque projet.
 
-**2.2.2** Il a aussi tous les droits d'administrateur de projet.
+**2.2.** Il a aussi tous les droits d'administrateur de projet.
 
 <a name="projet"></a>
-## 2.3 Administrateur de projet
+## 3. Administrateur de projet
 
-**2.3.1** Il doit pouvoir définir le corpus à annoter (téléverser ses documents).
+**3.1.** Il doit pouvoir définir le corpus à annoter (téléverser ses documents).
 
-**2.3.1.1.** Un corpus contient les fichiers suivants:
+**3.1.1.** Un corpus contient les fichiers suivants:
 
 - un ou plusieurs fichiers qui définissent les catégories d'annotation ( [Type System Descriptors](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xml.component_descriptor.type_system) )
 
@@ -87,80 +88,80 @@ On suppose qu’un utilisateur type n’a pas nécessairement d’expertise part
 - les fichiers correspondants xml [.xmi](https://uima.apache.org/d/uimaj-2.10.1/references.html#ugr.ref.xmi)
   qui contiennent les annotations et qui ont été produits soit par l'outil cTakes soit par l'outil d'annotation.
 
-**2.3.2** Il doit pouvoir modifier les catégories du projet.
+**3.2.** Il doit pouvoir modifier les catégories du projet.
 
-**2.3.3** Il doit pouvoir ajouter de nouveaux utilisateurs (annotateurs) de projet.
+**3.3.** Il doit pouvoir ajouter de nouveaux utilisateurs (annotateurs) de projet.
 
-**2.3.4** Il a aussi tous les droits d'annotateur.
+**3.4.** Il a aussi tous les droits d'annotateur.
 
 <a name="annotateur"></a>
-## 2.4 Annotateur
+## 4. Annotateur
 
-**2.4.1** Il doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet.
+**4.1.** Il doit pouvoir sélectionner un fichier à annoter si ce fichier fait partie de son projet.
 
-**2.4.2** Il doit pouvoir visualiser les annotations existantes d'une catégorie donnée et les textes correspondants. 
+**4.2.** Il doit pouvoir visualiser les annotations existantes d'une catégorie donnée et les textes correspondants. 
 
-**2.4.3** Il doit pouvoir supprimer une annotation existante.
+**4.3.** Il doit pouvoir supprimer une annotation existante.
 
-**2.4.4** Il doit pouvoir ajouter une nouvelle annotation à partir d'un texte sélectionné.
+**4.4.** Il doit pouvoir ajouter une nouvelle annotation à partir d'un texte sélectionné.
 
-**2.4.5** Plusieurs annotations peuvent être associées au même texte.
+**4.5.** Plusieurs annotations peuvent être associées au même texte.
 
 <a name="lecteur"></a>
-## 2.5 Lecteur
+## 5. Lecteur
 
-**2.5.1** Il doit pouvoir visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
+**5.1.** Il doit pouvoir visualiser les différentes annotations d’un corpus de texte et les catégories qui en découlent.
 
-**2.5.2** Il a la possibilité de télécharger un fichier ou un corpus entier avec ses différentes annotations.
+**5.2.** Il a la possibilité de télécharger un fichier ou un corpus entier avec ses différentes annotations.
 
 <a name="securite"></a>
-## 2.6. Sécurité
+## 6. Sécurité
 
 <a name="connexion"></a>
-**2.6.1** Connexion et authentification
+**6.1.** Connexion et authentification
 
-**2.6.1.1** L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
+**6.1.1.** L’application doit permettre à un utilisateur de se connecter grâce à son compte d’utilisateur et un mot de passe de manière efficace.
 
-**2.6.1.2** L’application doit permettre de restaurer le mot de passe en cas de perte.
+**6.1.2.** L’application doit permettre de restaurer le mot de passe en cas de perte.
 
 <a name="acces"></a>
-**2.6.2** L'accès au documents
+**6.2.** L'accès au documents
 
-**2.6.2.1** L’application doit permettre de gérer les accès et les restrictions aux projets et documents.
+**6.2.1.** L’application doit permettre de gérer les accès et les restrictions aux projets et documents.
 
 <a name="interfaces"></a>
-## 2.7 Interfaces externes
+## 7. Interfaces externes
 
-**2.7.1** Interface d’authentification des utilisateurs
+**7.1.** Interface d’authentification des utilisateurs
 
 Cette interface est la porte d’entrée du logiciel et sert à récupérer les informations de l’utilisateur en question.<br/>
 Source de données : Les données en relations avec les utilisateurs sont récupérées directement de la base de données en place.<br/>
 Relation avec les autres interfaces : Cette interface définit les droits que l’utilisateur a lorsque sa session est commencée.
 
-**2.7.2** Interface de sélection du répertoire
+**7.2.** Interface de sélection du répertoire
 
 Cette interface permet la sélection du projet et du fichier qui sera ouvert. Elle permet aussi d’importer un nouveau fichier texte.<br/>
 Source et destination de données : Les données sont récupérées et importées directement de la base de données en place.<br/>
 Relation avec les autres interfaces : Cette interface définit ce qui sera ouvert dans l’interface de manipulation des données.
 
-**2.7.3** Interface d’administrateur de projet
+**7.3.** Interface d’administrateur de projet
 
 Cette interface permet à l’administrateur d’ajouter des annotateurs à son corpus.<br/>
 Source et destination de données : Toutes données modifiées ou ajoutées (permissions et utilisateurs) proviennent de la base de données en place.<br/>
 Relation avec les autres interfaces : Cette interface en affecte plusieurs dont l’interface de manipulation des données.
 
-**2.7.4** Interface de manipulation des données
+**7.4.** Interface de manipulation des données
 
 Cette interface permet de visualiser le fichier xml et de lui appliquer des annotations.<br/>
 Destination de données : Toutes données modifiées prennent effet directement dans la base de données en place.<br/>
 Relation avec les autres interfaces : Cette interface est dépendante de l’interface de création de catégories.
 
-**2.7.5** Interface de création de catégories
+**7.5.** Interface de création de catégories
 
-**2.7.6** Interface de l’administrateur système
+**7.6.** Interface de l’administrateur système
 
 <a name="glossaire"></a>
-# Glossaire
+# III Glossaire
 + Administrateur de projet
 > Un utilisateur créateur d’un projet. Celui-ci peut déterminer les catégories d’annotations associées au corpus, ajouter des annotateurs au projet, et importer des fichiers textes au corpus. Tous les privilèges accordés aux annotateurs sont étendus à l’administrateur.
 + Administrateur de système
@@ -181,7 +182,7 @@ Relation avec les autres interfaces : Cette interface est dépendante de l’int
 > Le fichier texte ou le fichier de format UIMA.
 
 <a name="contraintes"></a>
-# Contraintes d’ordre général
+# IV Contraintes d’ordre général
 - Tout le cheminement (cahier de charges, plan de tests, code, ...) doit être partagé sur GitHub.
 
 - L'application doit fonctionner au moins sur les navigateurs Chrome et Firefox.
@@ -189,6 +190,6 @@ Relation avec les autres interfaces : Cette interface est dépendante de l’int
 - L'application sera développée en utilisant soit la plateforme de développement Firebase, soit Docker sur un VPS Linux, soit ... .
 
 <a name="evolution"></a>
-# Évolution de l'application
+# V Évolution de l'application
 
 - Traitement des situations où deux annotateurs ne sont pas en accord (e.g. niveau de certitude).
