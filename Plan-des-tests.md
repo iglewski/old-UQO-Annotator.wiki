@@ -1,11 +1,16 @@
+<!--
+I Tests unitaires
 
-# I. Tests unitaires
+II Tests de performance
+-->
+
+# I Tests unitaires
 
 Attention: Les points de contrôle indiquent les endroits où vous devez comparer les résultats obtenus par vos tests et les valeurs attendues, représentant une exécution sans problèmes.
 
 ## 1. Fonctionnement général
 
-#### _Test 1.1 Accès à l’application._
+#### _Test 1.1.a Accès à l’application._
 
 <table>
 <tr>
@@ -30,7 +35,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 </tr>
 </table>
 
-##### Scénario de test 1.1.a
+##### Scénario de test
 
 <table>
 <tr>
@@ -56,7 +61,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 </tr>
 </table> 
 
-#### _Test 1.2 Accès concurrent._
+#### _Test 1.2.a Accès concurrent._
 
 <table>
 <tr>
@@ -81,7 +86,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 </tr>
 </table>
 
-##### Scénario de test 1.2.a
+##### Scénario de test
 
 <table>
 <tr>
@@ -135,7 +140,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 </tr>
 </table> 
 
-#### _Test 1.4 Accès aux statistiques sur les documents annotés._
+#### _Test 1.4.a Accès aux statistiques sur les documents annotés._
 
 <table>
 <tr>
@@ -160,7 +165,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 </tr>
 </table>
 
-##### Scénario de test 1.4.a
+##### Scénario de test
 
 <table>
 <tr>
@@ -195,7 +200,70 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 ## 2. Administrateur du système
 
-#### _Test 2.2 Ajout d'administrateur de projet._
+#### _Test 2.1.a Ajout d'un projet._
+
+<table>
+<tr>
+<td>Objectif:</td>
+<td>Vérifier s’il est possible pour un administrateur
+de système de créer un projet d’annotation.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>2.1, 7.6</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>Il est possible d’accéder au répertoire du projet
+d’annotation.</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td></td>
+</tr>
+</table>
+
+##### Scénario de test
+
+<table>
+<tr>
+<th>Étape</th>
+<th>Point de contrôle?</th>
+<th>Action</th>
+<th>Valeurs à saisir</th>
+<th>Valeurs attendues</th>
+</tr>
+<tr>
+<td> 1 </td>
+<td> Non</td>
+<td>L'administrateur de système se connecte.</td>
+<td>Identifiant et mot de passe valides de l'administrateur de système</td>
+<td></td>
+</tr>
+<tr>
+<td> 2 </td>
+<td>Oui</td>
+<td>Envoyer une demande de création de projet</td>
+<td>Un nouveau identifiant de projet à créer;<br/>
+    Nom de projet à créer;<br/>
+    Identifiant d'administrateur de projet
+</td>
+<td>Confirmation de création de projet</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Non</td>
+<td>Supprimer le projet</td>
+<td>ID de projet</td>
+<td></td>
+</tr>
+</table> 
+
+#### _Test 2.1.b Ajout de plusieurs administrateurs de projet._
 
 <table>
 <tr>
@@ -220,7 +288,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 </tr>
 </table>
 
-##### Scénario de test 2.2.a
+##### Scénario de test
 
 <table>
 <tr>
@@ -262,7 +330,7 @@ Attention: Les points de contrôle indiquent les endroits où vous devez compare
 
 ## 3. Administrateur de projet
 
-#### _Test 3.3 Création d’un utilisateur de type Annotateur_
+#### _Test 3.3.a Création d’un utilisateur de type Annotateur_
 
 <table>
 <tr>
@@ -272,7 +340,7 @@ de créer un nouvel utilisateur de type Annotateur.</td>
 </tr>
 <tr>
 <td>Références:</td>
-<td>2.3.3</td>
+<td>3.3</td>
 </tr>
 <tr>
 <td>Technique:</td>
@@ -290,7 +358,7 @@ L'utilisateur à ajouter a déjà un compte.
 </tr>
 </table>
 
-##### Scénario de test 3.3.a
+##### Scénario de test
 
 <table>
 <tr>
@@ -325,14 +393,14 @@ L'utilisateur à ajouter a déjà un compte.
 
 ## 6. Sécurité
 
-### 6.1 Connexion et authentification
+### 6.1. Connexion et authentification
 
-#### _Test 6.1.1 Connexion au serveur_
+#### _Test 6.1.1.a Connexion au serveur_
 
 <table>
 <tr>
 <td>Objectif:</td>
-<td>Tester le mécanisme d’authentification des utilisateurs.</td>
+<td>Tester le mécanisme d’authentification des utilisateurs avec données valides.</td>
 </tr>
 <tr>
 <td>Références:</td>
@@ -344,7 +412,7 @@ L'utilisateur à ajouter a déjà un compte.
 </tr>
 <tr>
 <td>Critère de succès:</td>
-<td>Connexion établie seulement si les données valides.</td>
+<td>Connexion établie</td>
 </tr>
 <tr>
 <td>Considérations particulières:</td>
@@ -352,7 +420,7 @@ L'utilisateur à ajouter a déjà un compte.
 </tr>
 </table>
 
-##### Scénario de test 6.1.1.a
+##### Scénario de test
 
 <table>
 <tr>
@@ -385,7 +453,32 @@ L'utilisateur à ajouter a déjà un compte.
 </tr>
 </table> 
 
-##### Scénario de test 6.1.1.b
+#### _Test 6.1.1.b Connexion au serveur_
+
+<table>
+<tr>
+<td>Objectif:</td>
+<td>Tester le mécanisme d’authentification des utilisateurs avec données invalides.</td>
+</tr>
+<tr>
+<td>Références:</td>
+<td>6.1.1</td>
+</tr>
+<tr>
+<td>Technique:</td>
+<td>En utilisant des mocks.</td>
+</tr>
+<tr>
+<td>Critère de succès:</td>
+<td>Connexion refusée.</td>
+</tr>
+<tr>
+<td>Considérations particulières:</td>
+<td>Ne pas utiliser de vrais utilisateurs.</td>
+</tr>
+</table>
+
+##### Scénario de test
 
 <table>
 <tr>
@@ -411,7 +504,7 @@ L'utilisateur à ajouter a déjà un compte.
 </tr>
 </table> 
 
-#### _Test 6.1.2 Restauration du mot de passe_
+#### _Test 6.1.2.a Restauration du mot de passe_
 
 <table>
 <tr>
@@ -444,7 +537,7 @@ L’utilisateur (peu importe le type) doit posséder un compte actif.
 </tr>
 </table>
 
-##### Scénario de test 6.1.2.a
+##### Scénario de test
 
 <table>
 <tr>
@@ -486,6 +579,7 @@ passe envoyé à l’adresse courriel entrée</td>
 </tr>
 </table> 
 
+# II Tests de performance
 
 <!--
 
