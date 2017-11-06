@@ -1,5 +1,6 @@
 # Standard de codage
 Le standard de codage est conçu de manière à respecter les différentes directives mis en place par Angular 4.  Ces directives décrivent un ensemble cohérent de conventions de codage, de nommage et d'espaces dans le code. 
+
 ## 1. Conventions de fichiers
 1.1 Extensions de fichier
 
@@ -19,27 +20,7 @@ Type : le type fournit un moyen cohérent d'identifier rapidement ce qui se trou
 Extension : est un suffixe de nom de fichier fait pour identifier son format.
 Angular 4 recommande les extensions .ts, .html, .css, .scss.
 
+## 2 Conventions de codage
 
-## 2. Principe de responsabilité SRP 
+Le code doit respecter les règles définies dans le fichier tslint.json. Pour l'interprétation des règles voir ce [document](https://palantir.github.io/tslint/rules/). La commande `ng lint` ou `ng lint --type-check` permet de vérifier si les règles sont satisfaites.
 
-Angular propose d’appliquer le principe de responsabilité unique (SRP) à tous les composants, services et autres symboles. Cela permet de rendre l'application plus propre, plus facile à lire et à maintenir, et plus testable. 
-
-### 2.1. Règle d'un style
-
-Il est recommandé d'envisager de limiter les fichiers à 400 lignes de code pour faciliter la lecture, la maintenance et l'évitement des collisions avec les équipes dans le contrôle des sources. 
-
-Il est recommandé de définir des petites fonctions et de les limiter à 75 lignes pour qu’un composant soit plus facile à tester, surtout quand il sert à un seul but. Les petites fonctions favorisent la réutilisation.
-
-De plus, les petites fonctions permettent d'éviter les bogues cachés associés à de grandes fonctions qui partagent des variables avec une portée externe, créent des fermetures non désirées ou un couplage indésirable avec des dépendances.
-
-Un composant par fichier évite les bogues cachés qui surviennent souvent lors de la combinaison de composants dans un fichier où ils peuvent partager des variables, créer des fermetures non désirées ou un couplage indésirable avec des dépendances. 
-
-Un seul composant peut être l'exportation par défaut pour son fichier, ce qui facilite le chargement paresseux avec le routeur. La clé est de rendre le code plus réutilisable, plus facile à lire et moins sujet aux erreurs.
-
-## 3 Conventions de codage
-
-### 3.2 Les classes
-
-3.2.1 Symboles et noms de fichiers
-
-Pour le nommage d’une classe, la conventions recommande d'utiliser des noms cohérents pour tous les éléments nommés d'après ce qu'ils représentent. Cela facilite l'identification et la référence rapide d'actifs de différents types.
